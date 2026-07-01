@@ -2,7 +2,7 @@
 
 Role-specific portfolio for Forward Deployed Engineer opportunities.
 
-**Live:** https://rdammala.github.io/RD-Forward-Deployed-Engineer/
+**Live:** https://rdammala-org.github.io/RD-Forward-Deployed-Engineer/
 
 ## Stack
 Vanilla HTML / CSS / JS · Google Fonts (Inter) · dark/light theme.
